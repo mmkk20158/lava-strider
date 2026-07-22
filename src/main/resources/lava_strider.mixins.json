@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.lavastrider.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"LivingEntityAttributesMixin",
+		"LivingEntityLavaTravelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
